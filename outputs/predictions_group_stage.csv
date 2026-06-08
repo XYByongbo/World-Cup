@@ -1,0 +1,73 @@
+match_no,date_et,time_et,group,home,away,venue,predicted_score,home_xg,away_xg,home_win_pct,draw_pct,away_win_pct,top_scores
+1,2026-06-11,15:00,A,Mexico,South Africa,"Mexico City Stadium, Mexico City",1-0,1.91,0.64,67.5,20.8,11.7,1-0:14.9%|2-0:14.2%|1-1:9.6%
+2,2026-06-11,22:00,A,Korea Republic,Czechia,"Guadalajara Stadium, Guadalajara",1-0,1.35,0.91,47.0,27.8,25.3,1-0:14.1%|1-1:12.8%|0-0:10.4%
+3,2026-06-12,15:00,B,Canada,Bosnia and Herzegovina,"Toronto Stadium, Toronto",1-0,1.61,0.76,57.5,24.9,17.7,1-0:15.0%|2-0:12.1%|1-1:11.5%
+4,2026-06-12,21:00,D,USA,Paraguay,"Los Angeles Stadium, Los Angeles",1-0,1.68,0.73,60.1,23.9,16.0,1-0:15.1%|2-0:12.7%|1-1:11.0%
+5,2026-06-13,15:00,B,Qatar,Switzerland,"San Francisco Bay Area Stadium, San Francisco Bay Area",0-1,0.86,1.43,22.7,27.0,50.3,0-1:14.5%|1-1:12.5%|0-2:10.3%
+6,2026-06-13,18:00,C,Brazil,Morocco,"New York/New Jersey Stadium, New Jersey",1-1,1.19,1.03,39.5,28.8,31.6,1-1:13.3%|1-0:12.9%|0-1:11.2%
+7,2026-06-13,21:00,C,Haiti,Scotland,"Boston Stadium, Boston",0-1,0.95,1.29,27.5,28.3,44.2,0-1:13.7%|1-1:13.1%|0-0:10.6%
+8,2026-06-14,00:00,D,Australia,Turkiye,"BC Place Vancouver, Vancouver",1-1,1.15,1.07,37.5,29.0,33.6,1-1:13.4%|1-0:12.5%|0-1:11.7%
+9,2026-06-14,13:00,E,Germany,Curacao,"Houston Stadium, Houston",2-0,2.07,0.59,71.9,18.6,9.5,2-0:15.0%|1-0:14.5%|3-0:10.3%
+10,2026-06-14,16:00,F,Netherlands,Japan,"Dallas Stadium, Dallas",1-0,1.37,0.9,47.9,27.6,24.5,1-0:14.2%|1-1:12.7%|0-0:10.4%
+11,2026-06-14,19:00,E,Cote d'Ivoire,Ecuador,"Philadelphia Stadium, Philadelphia",1-1,1.07,1.14,33.7,29.0,37.3,1-1:13.4%|0-1:12.5%|1-0:11.7%
+12,2026-06-14,22:00,F,Sweden,Tunisia,"Monterrey Stadium, Monterrey",1-0,1.24,0.99,41.9,28.6,29.5,1-0:13.3%|1-1:13.2%|0-0:10.8%
+13,2026-06-15,12:00,H,Spain,Cabo Verde,"Atlanta Stadium, Atlanta",2-0,2.26,0.54,76.5,16.2,7.4,2-0:15.5%|1-0:13.7%|3-0:11.7%
+14,2026-06-15,15:00,G,Belgium,Egypt,"Seattle Stadium, Seattle",1-0,1.54,0.8,54.8,25.7,19.5,1-0:14.9%|1-1:11.9%|2-0:11.4%
+15,2026-06-15,18:00,H,Saudi Arabia,Uruguay,"Miami Stadium, Miami",0-1,0.81,1.52,20.0,26.0,54.1,0-1:14.8%|1-1:12.0%|0-2:11.3%
+16,2026-06-15,21:00,G,IR Iran,New Zealand,"Los Angeles Stadium, Los Angeles",1-0,1.77,0.69,63.1,22.7,14.2,1-0:15.1%|2-0:13.3%|1-1:10.5%
+17,2026-06-16,15:00,I,France,Senegal,"New York/New Jersey Stadium, New Jersey",1-0,1.58,0.78,56.3,25.2,18.4,1-0:15.0%|2-0:11.8%|1-1:11.6%
+18,2026-06-16,18:00,I,Iraq,Norway,"Boston Stadium, Boston",0-1,0.99,1.24,29.6,28.6,41.8,0-1:13.3%|1-1:13.2%|0-0:10.8%
+19,2026-06-16,21:00,J,Argentina,Algeria,"Kansas City Stadium, Kansas City",1-0,1.9,0.64,67.4,20.8,11.8,1-0:14.9%|2-0:14.2%|1-1:9.6%
+20,2026-06-17,00:00,J,Austria,Jordan,"San Francisco Bay Area Stadium, San Francisco Bay Area",1-0,1.54,0.8,54.9,25.7,19.4,1-0:14.9%|1-1:11.9%|2-0:11.4%
+21,2026-06-17,13:00,K,Portugal,Congo DR,"Houston Stadium, Houston",1-0,1.83,0.67,65.2,21.8,13.0,1-0:15.0%|2-0:13.7%|1-1:10.1%
+22,2026-06-17,16:00,L,England,Croatia,"Dallas Stadium, Dallas",1-0,1.4,0.88,49.0,27.3,23.7,1-0:14.3%|1-1:12.6%|0-0:10.3%
+23,2026-06-17,19:00,L,Ghana,Panama,"Toronto Stadium, Toronto",0-1,0.93,1.31,26.6,28.1,45.3,0-1:13.9%|1-1:13.0%|0-0:10.6%
+24,2026-06-17,22:00,K,Uzbekistan,Colombia,"Mexico City Stadium, Mexico City",0-1,0.83,1.48,21.2,26.5,52.4,0-1:14.7%|1-1:12.2%|0-2:10.8%
+25,2026-06-18,12:00,A,Czechia,South Africa,"Atlanta Stadium, Atlanta",1-0,1.32,0.93,45.6,28.0,26.4,1-0:13.9%|1-1:12.9%|0-0:10.5%
+26,2026-06-18,15:00,B,Switzerland,Bosnia and Herzegovina,"Los Angeles Stadium, Los Angeles",1-0,1.69,0.73,60.5,23.7,15.8,1-0:15.1%|2-0:12.8%|1-1:11.0%
+27,2026-06-18,18:00,B,Canada,Qatar,"BC Place Vancouver, Vancouver",1-0,1.54,0.8,54.9,25.7,19.4,1-0:14.9%|1-1:11.9%|2-0:11.4%
+28,2026-06-18,21:00,A,Mexico,Korea Republic,"Guadalajara Stadium, Guadalajara",1-0,1.49,0.82,53.0,26.3,20.7,1-0:14.7%|1-1:12.1%|2-0:11.0%
+29,2026-06-19,15:00,D,USA,Australia,"Seattle Stadium, Seattle",1-0,1.49,0.82,53.0,26.3,20.7,1-0:14.7%|1-1:12.1%|2-0:11.0%
+30,2026-06-19,18:00,C,Scotland,Morocco,"Boston Stadium, Boston",0-1,0.79,1.55,19.2,25.6,55.1,0-1:14.9%|1-1:11.8%|0-2:11.5%
+31,2026-06-19,21:00,C,Brazil,Haiti,"Philadelphia Stadium, Philadelphia",2-0,2.13,0.58,73.4,17.8,8.8,2-0:15.2%|1-0:14.3%|3-0:10.8%
+32,2026-06-20,00:00,D,Turkiye,Paraguay,"San Francisco Bay Area Stadium, San Francisco Bay Area",1-0,1.37,0.9,47.7,27.6,24.6,1-0:14.2%|1-1:12.7%|0-0:10.4%
+33,2026-06-20,13:00,F,Netherlands,Sweden,"Houston Stadium, Houston",1-0,1.72,0.72,61.4,23.4,15.2,1-0:15.1%|2-0:12.9%|1-1:10.8%
+34,2026-06-20,16:00,E,Germany,Cote d'Ivoire,"Toronto Stadium, Toronto",1-0,1.6,0.77,57.2,25.0,17.9,1-0:15.0%|2-0:12.0%|1-1:11.5%
+35,2026-06-20,20:00,E,Ecuador,Curacao,"Kansas City Stadium, Kansas City",1-0,1.69,0.73,60.4,23.8,15.8,1-0:15.1%|2-0:12.7%|1-1:11.0%
+36,2026-06-21,00:00,F,Tunisia,Japan,"Monterrey Stadium, Monterrey",0-1,0.9,1.37,24.7,27.6,47.7,0-1:14.2%|1-1:12.7%|0-0:10.4%
+37,2026-06-21,12:00,H,Spain,Saudi Arabia,"Atlanta Stadium, Atlanta",2-0,2.21,0.55,75.5,16.7,7.8,2-0:15.4%|1-0:13.9%|3-0:11.4%
+38,2026-06-21,15:00,G,Belgium,IR Iran,"Los Angeles Stadium, Los Angeles",1-0,1.42,0.87,49.9,27.1,22.9,1-0:14.5%|1-1:12.5%|2-0:10.2%
+39,2026-06-21,18:00,H,Uruguay,Cabo Verde,"Miami Stadium, Miami",1-0,1.79,0.69,63.8,22.4,13.8,1-0:15.1%|2-0:13.5%|1-1:10.3%
+40,2026-06-21,21:00,G,New Zealand,Egypt,"BC Place Vancouver, Vancouver",0-1,0.85,1.44,22.3,26.9,50.8,0-1:14.5%|1-1:12.4%|0-2:10.4%
+41,2026-06-22,13:00,J,Argentina,Austria,"Dallas Stadium, Dallas",1-0,1.82,0.67,64.8,22.0,13.2,1-0:15.0%|2-0:13.7%|1-1:10.1%
+42,2026-06-22,17:00,I,France,Iraq,"Philadelphia Stadium, Philadelphia",2-0,2.2,0.56,75.0,17.0,8.0,2-0:15.4%|1-0:14.0%|3-0:11.2%
+43,2026-06-22,20:00,I,Norway,Senegal,"New York/New Jersey Stadium, New Jersey",0-1,0.95,1.29,27.6,28.3,44.1,0-1:13.7%|1-1:13.1%|0-0:10.6%
+44,2026-06-22,23:00,J,Jordan,Algeria,"San Francisco Bay Area Stadium, San Francisco Bay Area",0-1,0.95,1.3,27.2,28.2,44.6,0-1:13.8%|1-1:13.0%|0-0:10.6%
+45,2026-06-23,13:00,K,Portugal,Uzbekistan,"Houston Stadium, Houston",1-0,1.87,0.66,66.3,21.3,12.4,1-0:15.0%|2-0:14.0%|1-1:9.8%
+46,2026-06-23,16:00,L,England,Ghana,"Boston Stadium, Boston",2-0,2.19,0.56,74.9,17.0,8.1,2-0:15.4%|1-0:14.0%|3-0:11.2%
+47,2026-06-23,19:00,L,Panama,Croatia,"Toronto Stadium, Toronto",0-1,0.9,1.36,24.7,27.6,47.6,0-1:14.2%|1-1:12.8%|0-0:10.4%
+48,2026-06-23,22:00,K,Colombia,Congo DR,"Guadalajara Stadium, Guadalajara",1-0,1.64,0.75,58.8,24.4,16.8,1-0:15.1%|2-0:12.4%|1-1:11.3%
+49,2026-06-24,15:00,B,Switzerland,Canada,"BC Place Vancouver, Vancouver",1-0,1.24,0.99,42.0,28.6,29.4,1-0:13.3%|1-1:13.2%|0-0:10.8%
+50,2026-06-24,15:00,B,Bosnia and Herzegovina,Qatar,"Seattle Stadium, Seattle",1-1,1.13,1.09,36.6,29.0,34.4,1-1:13.4%|1-0:12.3%|0-1:11.8%
+51,2026-06-24,18:00,C,Morocco,Haiti,"Atlanta Stadium, Atlanta",2-0,2.12,0.58,73.2,17.9,8.9,2-0:15.1%|1-0:14.3%|3-0:10.7%
+52,2026-06-24,18:00,C,Scotland,Brazil,"Miami Stadium, Miami",0-1,0.79,1.56,18.9,25.5,55.6,0-1:14.9%|1-1:11.8%|0-2:11.6%
+53,2026-06-24,21:00,A,South Africa,Korea Republic,"Monterrey Stadium, Monterrey",0-1,0.92,1.33,26.0,28.0,46.1,0-1:14.0%|1-1:12.9%|0-0:10.5%
+54,2026-06-24,21:00,A,Czechia,Mexico,"Mexico City Stadium, Mexico City",0-1,0.82,1.5,20.4,26.1,53.5,0-1:14.8%|1-1:12.1%|0-2:11.1%
+55,2026-06-25,16:00,E,Curacao,Cote d'Ivoire,"Philadelphia Stadium, Philadelphia",0-1,0.91,1.35,25.1,27.8,47.1,0-1:14.1%|1-1:12.8%|0-0:10.4%
+56,2026-06-25,16:00,E,Ecuador,Germany,"New York/New Jersey Stadium, New Jersey",0-1,0.96,1.28,27.8,28.3,43.9,0-1:13.7%|1-1:13.1%|0-0:10.7%
+57,2026-06-25,19:00,F,Tunisia,Netherlands,"Kansas City Stadium, Kansas City",0-1,0.77,1.59,18.1,25.1,56.7,0-1:15.0%|0-2:11.9%|1-1:11.6%
+58,2026-06-25,19:00,F,Japan,Sweden,"Dallas Stadium, Dallas",1-0,1.48,0.83,52.4,26.5,21.2,1-0:14.7%|1-1:12.2%|2-0:10.8%
+59,2026-06-25,22:00,D,Turkiye,USA,"Los Angeles Stadium, Los Angeles",0-1,0.96,1.28,27.9,28.4,43.7,0-1:13.6%|1-1:13.1%|0-0:10.7%
+60,2026-06-25,22:00,D,Paraguay,Australia,"San Francisco Bay Area Stadium, San Francisco Bay Area",1-1,1.05,1.17,32.5,28.9,38.6,1-1:13.3%|0-1:12.7%|1-0:11.4%
+61,2026-06-26,15:00,I,Norway,France,"Boston Stadium, Boston",0-1,0.71,1.72,15.2,23.4,61.5,0-1:15.1%|0-2:13.0%|1-1:10.8%
+62,2026-06-26,15:00,I,Senegal,Iraq,"Toronto Stadium, Toronto",1-0,1.74,0.71,62.1,23.1,14.8,1-0:15.1%|2-0:13.1%|1-1:10.7%
+63,2026-06-26,20:00,H,Cabo Verde,Saudi Arabia,"Houston Stadium, Houston",1-1,1.14,1.08,37.0,29.0,34.0,1-1:13.4%|1-0:12.4%|0-1:11.8%
+64,2026-06-26,20:00,H,Uruguay,Spain,"Guadalajara Stadium, Guadalajara",0-1,0.86,1.42,22.8,27.1,50.1,0-1:14.5%|1-1:12.5%|0-2:10.3%
+65,2026-06-26,23:00,G,New Zealand,Belgium,"BC Place Vancouver, Vancouver",0-1,0.67,1.84,12.8,21.6,65.5,0-1:15.0%|0-2:13.8%|1-1:10.0%
+66,2026-06-26,23:00,G,Egypt,IR Iran,"Seattle Stadium, Seattle",1-1,1.09,1.13,34.6,29.0,36.4,1-1:13.4%|0-1:12.3%|1-0:11.9%
+67,2026-06-27,17:00,L,Panama,England,"New York/New Jersey Stadium, New Jersey",0-1,0.76,1.61,17.5,24.8,57.7,0-1:15.0%|0-2:12.1%|1-1:11.4%
+68,2026-06-27,17:00,L,Croatia,Ghana,"Philadelphia Stadium, Philadelphia",1-0,1.95,0.63,68.9,20.1,11.0,1-0:14.8%|2-0:14.5%|3-0:9.4%
+69,2026-06-27,19:30,K,Colombia,Portugal,"Miami Stadium, Miami",1-1,1.06,1.16,33.0,28.9,38.1,1-1:13.4%|0-1:12.6%|1-0:11.5%
+70,2026-06-27,19:30,K,Congo DR,Uzbekistan,"Atlanta Stadium, Atlanta",1-1,1.2,1.02,40.2,28.8,31.0,1-1:13.3%|1-0:13.0%|0-1:11.0%
+71,2026-06-27,22:00,J,Algeria,Austria,"Kansas City Stadium, Kansas City",1-1,1.13,1.09,36.5,29.0,34.5,1-1:13.4%|1-0:12.3%|0-1:11.9%
+72,2026-06-27,22:00,J,Jordan,Argentina,"Dallas Stadium, Dallas",0-1,0.63,1.96,11.0,20.1,69.0,0-1:14.8%|0-2:14.5%|0-3:9.5%

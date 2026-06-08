@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 世界杯预测数据大屏</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="screen">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">2026 世界杯小组赛</p>
+        <h1>世界杯单场比分预测实时大屏</h1>
+      </div>
+      <div class="status">
+        <span id="syncStatus">等待同步</span>
+        <span id="sourceStatus" class="source-pill">实时源待连接</span>
+        <span id="refreshCountdown" class="refresh-chip">下次刷新 --</span>
+        <button id="refresh">立即同步</button>
+      </div>
+    </header>
+
+    <section class="kpi-grid">
+      <article class="kpi">
+        <span>覆盖比赛</span>
+        <strong id="statMatches">0</strong>
+        <em>小组赛赛程</em>
+      </article>
+      <article class="kpi">
+        <span>强倾向</span>
+        <strong id="statStrong">0</strong>
+        <em>胜负较明确</em>
+      </article>
+      <article class="kpi">
+        <span>中倾向</span>
+        <strong id="statMedium">0</strong>
+        <em>存在一定倾向</em>
+      </article>
+      <article class="kpi">
+        <span>开放局</span>
+        <strong id="statOpen">0</strong>
+        <em>胜平负接近</em>
+      </article>
+      <article class="kpi">
+        <span>平均预期进球</span>
+        <strong id="statXg">0.00</strong>
+        <em>预期进球均值</em>
+      </article>
+      <article class="kpi">
+        <span>实时匹配</span>
+        <strong id="statLive">0</strong>
+        <em>实时源命中</em>
+      </article>
+    </section>
+
+    <main class="dashboard">
+      <section class="panel group-panel">
+        <div class="panel-head">
+          <h2>小组态势</h2>
+          <select id="groupFilter"><option value="">全部</option></select>
+        </div>
+        <div id="groupBoard" class="group-board"></div>
+      </section>
+
+      <section class="panel hero-panel">
+        <div class="panel-head">
+          <h2>重点赛程雷达</h2>
+          <div class="filters">
+            <input id="search" placeholder="搜索球队">
+            <select id="modeFilter">
+              <option value="">全部</option>
+              <option value="live">实时匹配</option>
+              <option value="strong">强倾向</option>
+              <option value="open">开放局</option>
+            </select>
+          </div>
+        </div>
+        <div id="featuredMatch" class="featured-match"></div>
+        <div id="timeline" class="timeline"></div>
+      </section>
+
+      <section class="panel side-panel">
+        <div class="panel-head">
+          <h2>风险榜</h2>
+        </div>
+        <div class="rank-block">
+          <h3>最明确</h3>
+          <div id="strongList"></div>
+        </div>
+        <div class="rank-block">
+          <h3>最开放</h3>
+          <div id="openList"></div>
+        </div>
+        <div class="rank-block">
+          <h3>潜在冷门</h3>
+          <div id="upsetList"></div>
+        </div>
+      </section>
+
+      <section class="panel analytics-panel">
+        <div class="panel-head">
+          <h2>预测统计总览</h2>
+          <span id="analyticsCount">0 场样本</span>
+        </div>
+        <div class="analytics-grid">
+          <article class="chart-card">
+            <h3>胜 / 平 / 负概率池</h3>
+            <div id="outcomeChart"></div>
+          </article>
+          <article class="chart-card">
+            <h3>高频预测比分</h3>
+            <div id="scoreChart"></div>
+          </article>
+          <article class="chart-card">
+            <h3>预期进球区间</h3>
+            <div id="xgChart"></div>
+          </article>
+          <article class="chart-card">
+            <h3>小组竞争激烈度</h3>
+            <div id="competitionChart"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel table-panel">
+        <div class="panel-head">
+          <h2>全量比赛预测</h2>
+          <span id="rowCount">0 场</span>
+        </div>
+        <div id="matchTable"></div>
+      </section>
+    </main>
+
+    <section id="errorBox" class="error hidden"></section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
